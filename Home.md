@@ -1,8 +1,8 @@
-Welcome to the coderarcade wiki!
+# Welcome to the coderarcade wiki!
 
-Table of Contents
+## Table of Contents
 
-An Overview
-Breakdown of Roles by Group Member
-Schedule
-Significant Issues
+* An Overview
+* Breakdown of Roles by Group Member
+* Schedule
+* Significant Issues
