@@ -1,6 +1,6 @@
 # Week 1
 * Monday, July 8th
-    ** Freak out, pair up
+* * Freak out, pair up
 
 * Wednesday, July 10th
 ** GitHub setup, brainstorm, wireframes
