@@ -6,9 +6,11 @@
 ** GitHub setup, brainstorm, wireframes
 
 * Saturday, July 13th
+** Market research
 
 # Week 2
 * Monday, July 15th
+** Loaded first game
 
 * Wednesday, July 17th
 
