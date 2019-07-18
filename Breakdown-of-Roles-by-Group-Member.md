@@ -8,4 +8,4 @@
 * Game Integration
 * Authentication
 
-![Project Management Board](resources/project-management-board.png)
+![Project Management Board](https://github.com/coderarcade/coderarcade/blob/master/resources/project-management-board.png)
