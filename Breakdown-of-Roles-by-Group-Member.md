@@ -7,3 +7,5 @@
 * Back End
 * Game Integration
 * Authentication
+
+![Project Management Board](resources/project-management-board.png)
