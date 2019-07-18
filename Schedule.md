@@ -4,37 +4,52 @@
   * Freak out, pair up
 
 * Wednesday, July 10th
-** GitHub setup, brainstorm, wireframes
+
+  * GitHub setup, brainstorm, wireframes
 
 * Saturday, July 13th
-** Market research
+
+  * Market research
 
 # Week 2
 * Monday, July 15th
-** Loaded first game
+
+  * Loaded first game
 
 * Wednesday, July 17th
-** Load second game
+
+  * Load second and third games
 
 * Saturday, July 20th
-** Load three games
+
+  * Handle Authentication
 
 # Week 3
 * Monday, July 22nd
-** DB
+
+  * Save High Scores
 
 * Wednesday, July 24th
-** Socket.io
+
+  * Socket.io / Multiplayer
 
 * Saturday, July 27th
-** Sockets and DB
+
+  * Additional Games
 
 # Week 4
 * Monday, July 29th
-** Additional Games
+
+  * Additional Games
 
 * Wednesday, July 31st
 
+  * Additional Games / Socket
+
 * Saturday, August 3rd
 
+  * Polish
+
 * Monday, August 5th
+
+  * Graduation / Presentations
