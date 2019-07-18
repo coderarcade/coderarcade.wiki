@@ -8,4 +8,4 @@
 * Game Integration
 * Authentication
 
-![Project Management Board](./resources/project-management-board.png)
+![Project Management Board](resources/project-management-board.png)
