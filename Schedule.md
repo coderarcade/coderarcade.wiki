@@ -22,12 +22,12 @@
 
 * Saturday, July 20th
 
-  * Handle Authentication
+  * Socket.io / chat functions
 
 # Week 3
 * Monday, July 22nd
 
-  * Save High Scores
+  * Handle authentication / Save High Scores
 
 * Wednesday, July 24th
 
