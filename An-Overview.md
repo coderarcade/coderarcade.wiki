@@ -5,7 +5,7 @@
 # What technologies they expect their app to implement.
 * HTML
 * CSS
-* Bootstrap
+* Material-UI
 * React
-* React Spring
-* Phaser...
+* socket.io
+* EC2
