@@ -27,24 +27,24 @@
 # Week 3
 * Monday, July 22nd
 
-  * Handle authentication / Save High Scores
+  * EC2 Hosting
 
 * Wednesday, July 24th
 
-  * Socket.io / Multiplayer
+  * EC2 / Socket.io
 
 * Saturday, July 27th
 
-  * Additional Games
+  * Socket.io
 
 # Week 4
 * Monday, July 29th
 
-  * Additional Games
+  * Socket / Authentication
 
 * Wednesday, July 31st
 
-  * Additional Games / Socket
+  * Auth / Database
 
 * Saturday, August 3rd
 
